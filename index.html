@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verificador de Aposentadoria</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="bg-decoration">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+    </div>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="icon-wrap">🏖️</div>
+            <h1>Verificador de<br /><span>Aposentadoria</span></h1>
+            <p class="subtitle">Descubra se você já pode se aposentar com base em dois critérios simples.</p>
+        </header>
+
+        <section class="card">
+
+            <div class="regras">
+                <h2>Critérios</h2>
+                <ul>
+                    <li>
+                        <span class="badge or">OU</span>
+                        <div>
+                            <strong>Idade acima de 65 anos</strong>
+                            <span>Atingiu a idade mínima</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="badge or">OU</span>
+                        <div>
+                            <strong>Contribuição igual ou acima de 30 anos</strong>
+                            <span>Tempo mínimo de contribuição</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="form-group">
+                <label for="idade">Sua Idade</label>
+                <div class="input-wrap">
+                    <input type="number" id="idade" placeholder="Ex: 45" min="0" max="120" />
+                    <span class="unit">anos</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="contribuicao">Tempo de Contribuição</label>
+                <div class="input-wrap">
+                    <input type="number" id="contribuicao" placeholder="Ex: 25" min="0" max="60" />
+                    <span class="unit">anos</span>
+                </div>
+            </div>
+
+            <button id="btnVerificar" onclick="verificarAposentadoria()">
+                Verificar Elegibilidade
+            </button> 
+
+            <div class="resultado" id="resultado" aria-live="polite"></div>
+
+        </section>
+
+        <footer class="footer">
+            <p>Exercício — <code>IF / ELSE</code> com operador <code>||</code> (OU)</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
